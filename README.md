@@ -9,6 +9,36 @@ La opción 2 del menú recupera el historial completo desde el disco aunque se h
 - Estudiante: **Alexis Maier**
 - Integrantes del grupo: Alexis Maier (individual)
 
+## Datos institucionales
+
+- **Institución:** E.E.S.T. N.º 1 «Eduardo Ader» — Vicente López
+- **Curso:** 5.º 3.ª A-B
+- **Materia:** Laboratorio de Programación (LPR)
+- **Profesor:** Prof. York
+- **Actividad:** 7 — Mini juego piedra, papel o tijera con persistencia
+
+## Presentación de la Actividad
+
+Juego de consola que usa struct y fstream para guardar partidas en un archivo CSV y recuperarlas al reabrir el programa.
+
+## Integrantes y roles
+
+| Integrante | Rol / tarea asignada | Aporte individual |
+|---|---|---|
+| Alexis Maier | Lógica del juego, persistencia con fstream, capturas de reapertura e informe | [piedra-papel-tijera](https://github.com/alitomaier2010-netizen/piedra-papel-tijera) |
+
+## Requisitos e instalación
+
+1. **Git** instalado para clonar el repositorio.
+2. **Editor de código** (VS Code con extensiones de C/C++, o Visual Studio Community).
+3. **Compilador g++** (MinGW-w64 / MSYS2) agregado al `PATH` del sistema.
+4. Clonar y situarse en el directorio:
+
+```bash
+git clone https://github.com/alitomaier2010-netizen/piedra-papel-tijera.git
+cd piedra-papel-tijera
+```
+
 ## Estructura
 
 ```
@@ -40,3 +70,5 @@ g++ -std=c++11 src/main.cpp -o src/piedrapapelotijera.exe
 ```
 
 > El programa abre `src/historial_partidas.txt` con ruta relativa, por lo que debe ejecutarse desde la raíz del repositorio.
+
+**Espejo automático:** https://gitlab.com/Alitopro/piedra-papel-tijera
